@@ -1,4 +1,5 @@
 Manutec
+
 Sistema desktop de gerenciamento de manutenção de equipamentos em instituições de ensino. Permite cadastrar equipamentos, registrar solicitações, atribuir técnicos e acompanhar os serviços até a conclusão.
 
 Projeto da disciplina de Análise e Projeto de Sistemas Orientado a Objetos — UFERSA, campus Pau dos Ferros.
