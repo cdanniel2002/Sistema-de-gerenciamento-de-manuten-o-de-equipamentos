@@ -1,0 +1,22 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Banco de dados local
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Configurações locais
+.vscode/
+.env
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
