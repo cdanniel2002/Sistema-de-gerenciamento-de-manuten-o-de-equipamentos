@@ -14,11 +14,13 @@ Pré-requisitos
 
 Instalação
 Baixe ou clone o repositório e abra o terminal na pasta do projeto. No Windows, execute:
+
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 
 Execução
+
 python main.py
 
 O banco de dados é criado automaticamente na primeira execução.
