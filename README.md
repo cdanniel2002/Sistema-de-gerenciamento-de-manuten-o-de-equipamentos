@@ -79,5 +79,5 @@ python teste_integracao.py
 
 ## Equipe
 
-- NOME DO INTEGRANTE
+- CARLOS DANNIEL GONÇALVES DA SILVA
 - NOME DO INTEGRANTE
