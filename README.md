@@ -24,7 +24,7 @@ O Manutec é desenvolvido utilizando as seguintes tecnologias:
 - Banco de dados:
   - [SQLite](https://www.sqlite.org/)
 - Diagramação:
-  - [PlantUML](https://plantuml.com/)
+  - [AstahUML](https://astahuml.com/)
 - Ambiente de desenvolvimento:
   - [Visual Studio Code](https://code.visualstudio.com/)
 
