@@ -16,7 +16,9 @@ Instalação
 Baixe ou clone o repositório e abra o terminal na pasta do projeto. No Windows, execute:
 
 python -m venv .venv
+
 .\.venv\Scripts\Activate.ps1
+
 python -m pip install -r requirements.txt
 
 Execução
@@ -32,4 +34,5 @@ Primeiro acesso
 Credenciais padrão destinadas exclusivamente à demonstração acadêmica local.
 
 Teste de integração
+
 python teste_integracao.py
