@@ -105,17 +105,42 @@ class Administrador(Usuario):
             ORDER BY nome
         """)
 
+    
     def atualizar_equipamento(self, codigo_patrimonio,
                               nome, localizacao):
 
         if not nome.strip() or not localizacao.strip():
             raise ValueError("Preencha todos os campos obrigatórios.")
 
+        resultado = self._banco.consultar("""
+            SELECT * FROM equipamentos
+            WHERE codigo_patrimonio = ?
+        """, (codigo_patrimonio,))
+
+        if not resultado:
+            raise ValueError("Equipamento não encontrado.")
+
+        dados = resultado[0]
+
+        equipamento = Equipamento(
+            self._banco,
+            dados["codigo_patrimonio"],
+            dados["nome"],
+            dados["localizacao"]
+        )
+
+        if equipamento.possui_solicitacao_ativa():
+            raise ValueError(
+                "Não é possível alterar um equipamento "
+                "que possui solicitação de manutenção ativa."
+            )
+
         self._banco.executar("""
             UPDATE equipamentos
             SET nome = ?, localizacao = ?
             WHERE codigo_patrimonio = ?
         """, (nome, localizacao, codigo_patrimonio))
+
 
     def excluir_equipamento(self, codigo_patrimonio):
         
